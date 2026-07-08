@@ -26,5 +26,5 @@
       "@workspace/ui/*": ["../../packages/ui/src/*"]
     }
   },
-  "include": ["src"]
+  "include": ["src", "../../packages/ui/src/components/Dashboard/CpuChart.tsx", "../../packages/ui/src/components/Dashboard/HealthCard.tsx", "../../packages/ui/src/components/Dashboard/MetricCard.tsx", "../../packages/ui/src/components/Dashboard/ProcessesTable.tsx"]
 }
